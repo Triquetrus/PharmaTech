@@ -1,0 +1,8 @@
+# Ignore build and binary files
+
+*.exe
+*.o
+*.out
+*.log
+data/inventory.txt
+data/sales.txt
